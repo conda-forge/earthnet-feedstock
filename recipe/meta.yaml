@@ -1,18 +1,18 @@
 {% set name = "earthnet" %}
-{% set version = "0.3.11" %}
+{% set version = "0.4.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/earthnet-{{ version }}.tar.gz
-  sha256: badb5e464edcdf9a8a8266bd13169d8d1c9eb73f671b16e477aaf1f9603c26c9
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/earthnet-{{ version }}.tar.gz
+  sha256: 333e4c77e31dd190506ab496b234360cb1e041227f1914a82df13178314f0ef8
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   host:
